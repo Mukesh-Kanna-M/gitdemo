@@ -1,1 +1,2 @@
-I am writting my first line of code and i am learning git for the first time.
+I am writting my first line of code and i am learning git for the first time
+Adding a new line in my file.
